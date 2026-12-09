@@ -112,7 +112,6 @@ const mysterySequence: Array<{
   { kind: "belief", text: "I believe the best technology feels simple, even when the code behind it definitely wasn’t." },
   { kind: "belief", text: "I build things people can actually use, not just projects that look impressive in a README." },
   { kind: "belief", text: "I ask a lot of questions because “it works” and “it makes sense” are not always the same thing." },
-  { kind: "belief", text: "I use AI to move faster, but I still bring the brain." },
   { kind: "belief", text: "I care about accessibility because “works on my machine” is not a user strategy." },
   { kind: "belief", text: "I choose progress over perfection, although I may still spend twenty minutes fixing one pixel." },
   { kind: "belief", text: "I share credit, ask for help, and try to be the kind of teammate people genuinely enjoy working with." },
